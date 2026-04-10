@@ -1,0 +1,7 @@
+.DS_Store
+scratch/
+__pycache__/
+*.pyc
+.gemini/
+.env
+node_modules/
